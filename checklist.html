@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checklist & Media</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    /* Checklist styles */
+    ul.checklist {
+      list-style: none;
+      padding-left: 0;
+      max-width: 360px;
+      width: 100%;
+      text-align: left;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+    ul.checklist li {
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+      display: flex;
+      align-items: center;
+    }
+    ul.checklist li input[type="checkbox"] {
+      margin-right: 16px;
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+    }
+    /* Media container for background image/video */
+    #mediaContainer {
+      width: 360px;
+      height: 200px;
+      border: 2px dashed #bbb;
+      border-radius: 12px;
+      background-color: #eee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #888;
+      font-size: 1.2rem;
+      user-select: none;
+      margin-bottom: 30px;
+      /* you can replace this with your background image or video */
+      /* background-image: url('your-image.jpg'); */
+      /* background-size: cover; */
+      /* background-position: center; */
+    }
+  </style>
+</head>
+<body>
+  <div id="mediaContainer">Background Image / Video Container</div>
+
+  <ul class="checklist" id="checklist">
+    <li><input type="checkbox" id="task1" /><label for="task1">Task One</label></li>
+    <li><input type="checkbox" id="task2" /><label for="task2">Task Two</label></li>
+    <li><input type="checkbox" id="task3" /><label for="task3">Task Three</label></li>
+    <li><input type="checkbox" id="task4" /><label for="task4">Task Four</label></li>
+  </ul>
+</body>
+</html>
